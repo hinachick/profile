@@ -304,6 +304,41 @@
       color: var(--text);
     }
 
+    .pub-entry {
+      display: flex;
+      flex-direction: row-reverse;
+      align-items: flex-start;
+      gap: 18px;
+    }
+
+    .pub-entry-image-link {
+      display: block;
+      width: 280px;
+      flex: 0 0 auto;
+      align-self: flex-start;
+      line-height: 0;
+    }
+
+    .pub-entry img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--soft);
+      transition: transform 180ms ease;
+    }
+
+    @media (hover: hover) {
+      .pub-entry img:hover {
+        position: relative;
+        z-index: 1;
+        transform: scale(1.12);
+      }
+    }
+
+    .pub-entry-content {
+      min-width: 0;
+    }
+
     .pub-list strong {
       color: var(--text);
       font-weight: 800;
@@ -577,6 +612,15 @@
       .section-body {
         padding: 24px 22px 26px;
       }
+
+      .pub-entry {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .pub-entry-image-link {
+        width: min(100%, 360px);
+      }
     }
   </style>
 </head>
@@ -640,33 +684,54 @@
         <h3 class="subheading">International Conferences</h3>
         <ol class="pub-list">
           <li>
-            <strong>Hina Kogure*</strong>, Kei Katsumata*, Taiki Miyanishi, Komei Sugiura,
-            "Stitch4D: 4D Urban Reconstruction from Sparse Multi-Location Observations via Spatio-Temporal Interpolation,"
-            WACV 2027
-            <span style="font-size: 12px; color: #999;">* denotes equal contribution</span>
-            <br>
-            <a class="tag" href="https://arxiv.org/abs/2604.07923" target="_blank">arXiv</a>
-            <a class="tag" href="https://stitch4d-project-page.vercel.app/" target="_blank">Project Page</a>
+            <div class="pub-entry">
+              <a class="pub-entry-image-link" href="https://arxiv.org/abs/2604.07923" target="_blank" rel="noopener noreferrer" aria-label="Open the Stitch4D arXiv paper">
+                <img src="images/stitch4D.png" alt="Stitch4D overview: reconstructing a unified 4D urban scene from distributed urban panoramas">
+              </a>
+              <div class="pub-entry-content">
+                <strong>Hina Kogure*</strong>, Kei Katsumata*, Taiki Miyanishi, Komei Sugiura,
+                "Stitch4D: 4D Urban Reconstruction from Sparse Multi-Location Observations via Spatio-Temporal Interpolation,"
+                WACV 2027
+                <span style="font-size: 12px; color: #999;">* denotes equal contribution</span>
+                <br>
+                <a class="tag" href="https://arxiv.org/abs/2604.07923" target="_blank">arXiv</a>
+                <a class="tag" href="https://stitch4d-project-page.vercel.app/" target="_blank">Project Page</a>
+              </div>
+            </div>
           </li>
         </ol>
 
         <h3 class="subheading">Preprints</h3>
         <ol class="pub-list">
           <li>
-            Kei Katsumata*, <strong>Hina Kogure*</strong>, Komei Sugiura, Taiki Miyanishi,
-            "ALiBi-Bench: Activity-Linked Inter-location Benchmark for Compositional Geo-Temporal Grounding in Urban Scenes,"
-            arXiv preprint, 2026
-            <span style="font-size: 12px; color: #999;">* denotes equal contribution</span>
-            <br>
-            <a class="tag" href="https://arxiv.org/abs/2612.13455" target="_blank" rel="noopener noreferrer">arXiv</a>
-            <a class="tag" href="https://alibibenchprojectpage.vercel.app/" target="_blank" rel="noopener noreferrer">Project Page</a>
+            <div class="pub-entry">
+              <a class="pub-entry-image-link" href="https://arxiv.org/abs/2612.13455" target="_blank" rel="noopener noreferrer" aria-label="Open the ALiBi-Bench arXiv paper">
+                <img src="images/ALiBi.png" alt="ALiBi-Bench overview showing geo-temporal grounding queries on a city map">
+              </a>
+              <div class="pub-entry-content">
+                Kei Katsumata*, <strong>Hina Kogure*</strong>, Komei Sugiura, Taiki Miyanishi,
+                "ALiBi-Bench: Activity-Linked Inter-location Benchmark for Compositional Geo-Temporal Grounding in Urban Scenes,"
+                arXiv preprint, 2026
+                <span style="font-size: 12px; color: #999;">* denotes equal contribution</span>
+                <br>
+                <a class="tag" href="https://arxiv.org/abs/2612.13455" target="_blank" rel="noopener noreferrer">arXiv</a>
+                <a class="tag" href="https://alibibenchprojectpage.vercel.app/" target="_blank" rel="noopener noreferrer">Project Page</a>
+              </div>
+            </div>
           </li>
           <li>
-            Shuitsu Koyama, Hiroki Nishimaki, Koki Seno, Yusuke Takagi, <strong>Hina Kogure</strong>, Yuiga Wada, Shunya Nagashima,
-            "Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation,"
-            arXiv preprint, 2026
-            <br>
-            <a class="tag" href="https://arxiv.org/abs/2611.41822" target="_blank" rel="noopener noreferrer">arXiv</a>
+            <div class="pub-entry">
+              <a class="pub-entry-image-link" href="https://arxiv.org/abs/2611.41822" target="_blank" rel="noopener noreferrer" aria-label="Open the Dahlia arXiv paper">
+                <img src="images/Dahlia.png" alt="Dahlia overview comparing text-audio alignment scores with human judgments">
+              </a>
+              <div class="pub-entry-content">
+                Shuitsu Koyama, Hiroki Nishimaki, Koki Seno, Yusuke Takagi, <strong>Hina Kogure</strong>, Yuiga Wada, Shunya Nagashima,
+                "Dahlia: An MLLM-Based Metric for Fine-Grained Text-Audio Alignment in Text-to-Audio Generation,"
+                arXiv preprint, 2026
+                <br>
+                <a class="tag" href="https://arxiv.org/abs/2611.41822" target="_blank" rel="noopener noreferrer">arXiv</a>
+              </div>
+            </div>
           </li>
         </ol>
 
